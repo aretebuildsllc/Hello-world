@@ -1,3 +1,5 @@
+Kachow
+
 # Arete & Co. — Client Sandbox
 
 > A shared workspace for Arete clients to explore, experiment, and exchange code in a structured environment.
